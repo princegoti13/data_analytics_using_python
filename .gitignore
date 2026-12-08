@@ -1,0 +1,21 @@
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+
+# IDE & OS temporary files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.xlsx
+~$*.docx
+
+# Local agent runtime hooks
+.github/modernize/
